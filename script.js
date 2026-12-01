@@ -108,7 +108,7 @@ const contentData = {
             thumbnail: "projects/todo list.webp"
         },
     ],
-
+    /* certifates*/
      certificates: [
        { 
         title: "Introduction to c", 
