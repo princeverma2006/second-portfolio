@@ -95,6 +95,18 @@ const contentData = {
             link: "https://stockflow-pv2006.netlify.app/",
             thumbnail: "projects/stockflow.webp"
         },
+        {
+            title: "Morrow Ecommerce",
+            desc: "A modern ecommerce storefront for clothing and accessories.",
+            link:"https://princeverma2006.github.io/morrow-ecommerce-website/",
+            thumbnail: "projects/morrow ecommerce.webp"
+        },
+        {
+            title: "To-Do List",
+            desc: "A simple task manager for adding and viewing tasks.",
+            link:"https://princeverma2006.github.io/todo-list/",
+            thumbnail: "projects/todo list.webp"
+        },
     ],
 
      certificates: [
@@ -151,6 +163,56 @@ const contentData = {
         title: "Treasure hunt", 
         desc: "Participating in a competition",
         thumbnail: "certificates/treasure-hunt.webp"
+    },
+    {
+        title: "Introduction to Java",
+        desc: "Learning the fundamentals of Java programming",
+        thumbnail: "certificates/Introduction to Java_certificate.webp"
+    },
+    {
+        title: "Java Intermediate",
+        desc: "Building intermediate Java programming skills",
+        thumbnail: "certificates/Java Intermediate_certificate.webp"
+    },
+    {
+        title: "Tech for Everyone",
+        desc: "Exploring technology fundamentals",
+        thumbnail: "certificates/Tech for Everyone_certificate.webp"
+    },
+    {
+        title: "Viksit Bharat Young Leaders Dialogue 2027",
+        desc: "Participating in the Viksit Bharat Young Leaders Dialogue",
+        thumbnail: "certificates/Viksit Bharat Young Leaders Dialogue (VBYLD) 2027.webp"
+    },
+    {
+        title: "AI and Automation Bootcamp",
+        desc: "Learning about AI and automation",
+        thumbnail: "certificates/ai and automation bootcamp.webp"
+    },
+    {
+        title: "Cloud 101",
+        desc: "Learning the basics of cloud computing",
+        thumbnail: "certificates/cloude 101.webp"
+    },
+    {
+        title: "Cloud Code 101",
+        desc: "Exploring cloud-based coding",
+        thumbnail: "certificates/cloude code 101.webp"
+    },
+    {
+        title: "Compile and Conquer",
+        desc: "Participating in a programming competition",
+        thumbnail: "certificates/compile and comqure.webp"
+    },
+    {
+        title: "Power BI and Excel Bootcamp",
+        desc: "Learning data analysis with Power BI and Excel",
+        thumbnail: "certificates/power bi and excel bootcamp.webp"
+    },
+    {
+        title: "Student Evaluation Test",
+        desc: "Completing a student evaluation test",
+        thumbnail: "certificates/student evaluation test.webp"
     },
         
     ],
